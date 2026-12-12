@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sreelakshmi R S | Data Analytics Portfolio</title>
+<meta name="description" content="Portfolio of Sreelakshmi R S, a Computer Science graduate focused on data analytics and data science. Python, SQL, Power BI, machine learning projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">Sreelakshmi R S</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <p class="label">Portfolio · 2026</p>
+      <h1>Sreelakshmi R S</h1>
+      <p class="role">Aspiring Data Analyst &amp; Data Scientist</p>
+      <p class="lede">Computer Science graduate with a foundation in Python, SQL and machine learning. I enjoy turning raw data into clear findings, and I build small end-to-end projects, from cleaning and modelling to a working web app.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/sreelakshmi-rs-28329426a" target="_blank" rel="noopener">View LinkedIn</a>
+        <a class="btn" href="https://github.com/sreelakshmi33" target="_blank" rel="noopener">View GitHub</a>
+        <button class="btn" type="button" id="copy-email" data-copy="sreelakshmisuni151@gmail.com">Copy email</button>
+        <a class="btn" href="#projects">See projects</a>
+      </div>
+      <div class="contact-line">
+        <span>sreelakshmisuni151@gmail.com</span>
+        <span>+91-87148 24562</span>
+      </div>
+    </div>
+    <div class="cell" aria-label="Profile summary">
+      <div class="cell-top"><span>In [1]</span><span>profile.py</span></div>
+<pre><span class="k">profile</span> = {
+  <span class="k">"role"</span>:   <span class="s">"Data analyst (fresher)"</span>,
+  <span class="k">"degree"</span>: <span class="s">"B.Tech CSE, 2026"</span>,
+  <span class="k">"stack"</span>:  [<span class="s">"Python"</span>, <span class="s">"SQL"</span>,
+            <span class="s">"Power BI"</span>, <span class="s">"Excel"</span>],
+  <span class="k">"ml"</span>:     [<span class="s">"scikit-learn"</span>, <span class="s">"GNN"</span>],
+  <span class="k">"looking_for"</span>: <span class="s">"Data analytics /
+                  data science roles"</span>,
+}</pre>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b>B.Tech CSE</b><span>GVT College of Engineering, Kannur</span></div>
+    <div class="fact"><b>CGPA 7.76</b><span>Oct 2022 – May 2026</span></div>
+    <div class="fact"><b>3 projects</b><span>ML, web app and dashboards</span></div>
+    <div class="fact"><b>8,462 sessions</b><span>used to train the intrusion detector</span></div>
+  </div>
+
+  <section id="projects">
+    <div class="sec-head">
+      <span class="label">Selected work</span>
+      <h2>Projects</h2>
+    </div>
+
+    <article class="project flagship">
+      <div class="p-top">
+        <h3>Cyber Intrusion Detection System</h3>
+        <span class="tag">2026 · Featured</span>
+      </div>
+      <ul class="chips stack"><li>Python</li><li>Scikit-learn</li><li>Streamlit</li><li>MySQL</li><li>PyMySQL</li></ul>
+      <ul class="points">
+        <li>Built a binary classifier that separates attack sessions from normal network sessions using Gaussian Naive Bayes, trained on 8,462 balanced sessions.</li>
+        <li>Engineered 11 model features from 8 session inputs using label and one-hot encoding.</li>
+        <li>Found that failed logins, login attempts and IP reputation are the strongest attack signals through class-wise feature analysis.</li>
+        <li>Developed a Streamlit web app with input validation, attack-probability output and verdict cards. Predictions are logged to a MySQL database through PyMySQL.</li>
+        <li>Added safeguards for unseen categories and feature-count mismatches to prevent runtime failures.</li>
+      </ul>
+      <p class="label pipe-title">How it works</p>
+      <ol class="pipe">
+        <li><b>8</b>session inputs</li>
+        <li><b>Encode</b>label + one-hot</li>
+        <li><b>11</b>model features</li>
+        <li><b>Gaussian NB</b>attack vs normal</li>
+        <li><b>Verdict</b>probability + card</li>
+        <li><b>MySQL</b>prediction log</li>
+      </ol>
+      <p class="signals"><strong>Inputs:</strong> packet size, protocol, login attempts, session duration, encryption method, IP reputation, failed logins, browser type.</p>
+    </article>
+
+    <article class="project">
+      <div class="p-top">
+        <h3>BACE-1 Inhibitor Prediction</h3>
+        <span class="tag">Machine learning</span>
+      </div>
+      <ul class="chips stack"><li>Python</li><li>Graph Neural Networks</li><li>Machine Learning</li></ul>
+      <ul class="points">
+        <li>Developed a fused encoder model that combines a graph neural network with sequence-based models to predict drug activity. Improved accuracy through iterative debugging and optimization.</li>
+        <li>Handled the dataset end to end, including molecular featurization, and wrote clean, modular Python code that is scalable and reproducible.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="p-top">
+        <h3>EcoSync: Smart Waste Management System</h3>
+        <span class="tag">Web application</span>
+      </div>
+      <ul class="chips stack"><li>React.js</li><li>REST API</li><li>JavaScript</li></ul>
+      <ul class="points">
+        <li>Built React dashboards for generator, collector and admin roles with role-based access control.</li>
+        <li>Integrated REST APIs for real-time waste data, bid management and pending requests, and fixed UI inconsistencies for a clean user experience.</li>
+        <li>Implemented filtering and bid acceptance workflows to match user requirements, with maintainable, readable code.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <span class="label">Toolkit</span>
+      <h2>Technical skills</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <ul class="chips"><li>Python</li><li>SQL</li><li>C</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Data and ML</h3>
+        <ul class="chips"><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Gaussian Naive Bayes</li><li>Label and one-hot encoding</li><li>Classification</li><li>Model evaluation</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Analysis and visualization</h3>
+        <ul class="chips"><li>Power BI</li><li>Microsoft Excel</li><li>Matplotlib</li><li>Exploratory data analysis</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Databases and tools</h3>
+        <ul class="chips"><li>MySQL</li><li>PyMySQL</li><li>Streamlit</li><li>Git</li><li>Jupyter Notebook</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="sec-head">
+      <span class="label">Background</span>
+      <h2>Education and certification</h2>
+    </div>
+    <div class="two">
+      <div class="card">
+        <span class="label">Oct 2022 – May 2026</span>
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p>GVT College of Engineering, Kannur. CGPA 7.76.</p>
+      </div>
+      <div class="card">
+        <span class="label">Jan 2025 – Jun 2025</span>
+        <h3>Python Foundation Certificate</h3>
+        <p>Core Python including data structures, functions, loops and modules, applied to scripting and data processing tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="strengths">
+    <div class="sec-head">
+      <span class="label">Working style</span>
+      <h2>Soft skills</h2>
+    </div>
+    <div class="soft">
+      <div><b>Communication</b><span>Explains technical ideas clearly to technical and non-technical stakeholders.</span></div>
+      <div><b>Problem solving</b><span>Approaches challenges logically to deliver optimized solutions.</span></div>
+      <div><b>Collaboration</b><span>Experienced working in cross-functional academic and internship environments.</span></div>
+      <div><b>Time management</b><span>Prioritizes tasks to meet deadlines.</span></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-block: 0;">
+    <div class="contact">
+      <span class="label" style="color: inherit; opacity: .7;">Contact</span>
+      <h2 style="margin-top: 8px;">Let's work on something with data.</h2>
+      <p>I am ready to start my career in data analytics or data science. Send a message, or connect on LinkedIn.</p>
+      <div class="row">
+        <span>sreelakshmisuni151@gmail.com</span>
+        <span>+91-87148 24562</span>
+        <a href="https://www.linkedin.com/in/sreelakshmi-rs-28329426a" target="_blank" rel="noopener">linkedin.com/in/sreelakshmi-rs-28329426a</a>
+        <a href="https://github.com/sreelakshmi33" target="_blank" rel="noopener">github.com/sreelakshmi33</a>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" id="copy-email-2" data-copy="sreelakshmisuni151@gmail.com">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/sreelakshmi-rs-28329426a" target="_blank" rel="noopener">Open LinkedIn</a>
+        <a class="btn" href="https://github.com/sreelakshmi33" target="_blank" rel="noopener">Open GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Sreelakshmi R S</footer>
+
+<script>
+(function () {
+  function copy(btn) {
+    var text = btn.getAttribute('data-copy');
+    var original = btn.textContent;
+    function done(ok) {
+      btn.textContent = ok ? 'Email copied' : 'Select the email shown above';
+      setTimeout(function () { btn.textContent = original; }, 2000);
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } catch (e) { done(false); }
+  }
+  ['copy-email', 'copy-email-2'].forEach(function (id) {
+    var b = document.getElementById(id);
+    if (b) b.addEventListener('click', function () { copy(b); });
+  });
+})();
+</script>
+</body>
+</html>
